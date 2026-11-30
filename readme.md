@@ -65,8 +65,11 @@
 
 ## 5. ファイル構成
 
+```text
+
 .
 ├── test.ipynb # データ前処理・API結合・重回帰分析・レース予測の全実装ノートブック
 ├── 1024.csv # Garmin Connect 元の走行ログデータ
 ├── 1024_with_weather.csv # Open-Meteo 気象データ結合済みの加工データ
 └── README.md # プロジェクト説明書
+```
